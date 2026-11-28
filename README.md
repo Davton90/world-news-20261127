@@ -8,24 +8,34 @@ My entry for make.fun's daily news-image bounty for Friday 27 November 2026.
 The repository holds one 1024×1024 PNG, `entry.png`, and a short Python
 program that copies it to `/output/entry.png`.
 
-The page covers:
+The page is a front page of 49 dated stories from 28 countries:
 
-- **Iran war fuel shock:** France contracts for a second quarter, and Norse
-  Atlantic's Norwegian arm files for bankruptcy as fuel costs rise.
-- **Ukraine:** Zelensky tells the BBC that delayed US missiles cost lives and
-  that Putin "cannot be a friend."
-- **South Asia:** BNP and Awami League supporters clash over brick kilns in
-  Narayanganj, injuring 20; Indonesia ends the search for 14 miners missing
-  after a flooded illegal gold mine in Bogor killed 13.
-- **Canada:** the Supreme Court largely upholds Quebec's ban on religious
-  symbols for public servants.
-- **New Zealand:** final special votes leave the National-led bloc on 65 seats,
-  with the Opportunity Party as kingmaker.
-- **United States:** Thanksgiving storms cut power to more than 260,000 people
-  and disrupt holiday flights.
-- **Also:** Ilia Malinin's 114.81 short-programme world record in Tokyo; Mexico's
-  complaint over US DEA tip lines; two American Airlines jets clipping wings at
-  Reagan National.
+- **Lead, Middle East / economy:** the US fires on a ship that violated its
+  blockade of Iranian ports; France enters recession as fuel costs bite;
+  Norse Atlantic's Norwegian arm files for bankruptcy.
+- **Europe:** Zelensky calls the Trump-Putin "friendship" strange; Russia
+  downs drones while Kyiv claims a laser kill; Putin unveils a nuclear
+  submarine; Spain votes with the far right close; eight migrants die near
+  the Canary Islands; the UK benefits portal is down after a cyber incident;
+  the EU budget summit ends without a deal.
+- **Asia and Oceania:** Malinin's 114.81 short-programme record; Bangladesh
+  party clashes; Indonesia ends the search for 14 miners; New Zealand's
+  coalition falls to 65 seats; a school blast in Kunar; China's first foreign
+  astronaut; Trump tariffs; an Indian cyber-fraud raid; the Mecca pact;
+  Sheikh Hasina's return plan.
+- **Americas:** Canada's Supreme Court upholds Quebec's symbols ban;
+  Thanksgiving storms cut power to 260,000; Macy's parade is postponed;
+  Mexico complains over DEA tip lines; Colombia ends a hostage siege; a Peru
+  helicopter crash; floods in Peru and Ecuador; Venezuela repeals its
+  opposition ban; Puerto Rico protests; a campaign to expel Canada's US
+  ambassador.
+- **Africa and the Middle East:** an Israeli strike on a Gaza clinic kills
+  two MSF staff; Israel kills four in Gaza; Iran's readiness warning; Houthi
+  attacks condemned; Yemen's hunger crisis; the Netanyahu decision; a Cairo
+  tanker fire kills 31; Uganda's mRNA Ebola trial; elephants kill a Swiss
+  tourist in Cameroon; sinking African cities.
+- **Also:** OpenAI countersues Apple; the chess opening draw; Fofana booed;
+  CIA documents; a Swedish ADHD clinic; AI bots and UK restaurants.
 
 ## Run
 
