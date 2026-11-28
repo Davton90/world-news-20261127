@@ -1,24 +1,21 @@
-"""make.fun entry — "Sum up 27 November's world news in one image".
+"""Copy the committed front page into the grader's output directory.
 
-The image is entry.png beside this file: a one-page newspaper of Friday
-27 November 2026, drawn by tools/render_entry.py and committed as the bytes to
-submit. The program runs twice and must write the same bytes both times, so it
-only copies the committed image to /output/entry.png.
-
-Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
-
-    python main.py
-    MAKEFUN_OUTPUT_DIR=out python main.py
+entry.png is fixed at the repository root, so the two grader runs write the
+same bytes. To test locally, point MAKEFUN_OUTPUT_DIR at a scratch folder.
 """
 
 from __future__ import annotations
 
 import os
-import shutil
 from pathlib import Path
 
-HERE = Path(__file__).resolve().parent
-OUT_DIR = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
 
-OUT_DIR.mkdir(parents=True, exist_ok=True)
-shutil.copyfile(HERE / "entry.png", OUT_DIR / "entry.png")
+def main() -> None:
+    here = Path(__file__).resolve().parent
+    destination = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
+    destination.mkdir(parents=True, exist_ok=True)
+    destination.joinpath("entry.png").write_bytes((here / "entry.png").read_bytes())
+
+
+if __name__ == "__main__":
+    main()

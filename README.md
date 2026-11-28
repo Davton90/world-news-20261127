@@ -1,54 +1,47 @@
-# The world on 27 November 2026 — one image
+# 27 November 2026, one page
 
 [![make.fun · news-image-20261127](https://make.fun/badge/news-image-20261127.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
 [![rank](https://make.fun/badge/news-image-20261127/Davton90/world-news-20261127/rank.svg)](https://make.fun/bounty/news-image-20261127/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
 [![reward](https://make.fun/badge/news-image-20261127/Davton90/world-news-20261127/reward.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
 
-An entry for make.fun's daily bounty ["Sum up 27 November's world news in one
-image"](https://make.fun/bounty/news-image-20261127): a single 1024×1024 image
-laid out as the front page of Friday 27 November 2026, plus the small program
-that writes it to `/output/entry.png`.
+My entry for make.fun's daily news-image bounty for Friday 27 November 2026.
+The repository holds one 1024×1024 PNG, `entry.png`, and a short Python
+program that copies it to `/output/entry.png`.
 
-The page carries the day's reported news:
+The page covers:
 
-- **Lead, Middle East / economy:** Iran's war fuel shock tips France into a
-  second quarter of contraction; Norse Atlantic's Norwegian arm files for
-  bankruptcy and cancels flights as fuel costs rise.
-- **Europe:** Zelensky tells the BBC that US missile delays are costing lives
-  and that Putin "cannot be a friend."
-- **Asia:** BNP and Awami League supporters clash over brick kilns in
-  Narayanganj, injuring 20; Indonesia ends the search for 14 missing miners
-  after floods at an illegal gold mine in Bogor killed 13.
-- **Americas:** Canada's Supreme Court largely upholds Quebec's ban on
-  religious symbols for public servants.
-- **Oceania:** final special votes cut New Zealand's National-led bloc to 65
-  seats, leaving the Opportunity Party as kingmaker.
-- **North America:** Thanksgiving storms leave more than 260,000 without power
+- **Iran war fuel shock:** France contracts for a second quarter, and Norse
+  Atlantic's Norwegian arm files for bankruptcy as fuel costs rise.
+- **Ukraine:** Zelensky tells the BBC that delayed US missiles cost lives and
+  that Putin "cannot be a friend."
+- **South Asia:** BNP and Awami League supporters clash over brick kilns in
+  Narayanganj, injuring 20; Indonesia ends the search for 14 miners missing
+  after a flooded illegal gold mine in Bogor killed 13.
+- **Canada:** the Supreme Court largely upholds Quebec's ban on religious
+  symbols for public servants.
+- **New Zealand:** final special votes leave the National-led bloc on 65 seats,
+  with the Opportunity Party as kingmaker.
+- **United States:** Thanksgiving storms cut power to more than 260,000 people
   and disrupt holiday flights.
-- **Also on the day:** Ilia Malinin sets a short-programme world record of
-  114.81 in Tokyo; Mexico complains to the US over DEA tip lines; two American
-  Airlines jets clip wings at Reagan National.
+- **Also:** Ilia Malinin's 114.81 short-programme world record in Tokyo; Mexico's
+  complaint over US DEA tip lines; two American Airlines jets clipping wings at
+  Reagan National.
 
-## Run it
+## Run
 
 ```sh
-python main.py                      # writes /output/entry.png
+python main.py
 MAKEFUN_OUTPUT_DIR=out python main.py
 ```
 
-The program has no dependencies and no network: it copies the committed
-`entry.png`, so both runs write the same bytes.
+No dependencies and no network are needed: the program only copies the PNG,
+so both runs produce identical bytes.
 
-## How the image was made
+## Image
 
-`tools/render_entry.py` lays the page out with Pillow (drawn at 2× and
-downsampled) and writes `entry.png`. Re-render with:
-
-```sh
-python tools/render_entry.py
-```
+Drawn from scratch with Pillow at 2× and downsampled to 1024×1024. The drawing
+script is kept outside this entry; the committed PNG is the deliverable.
 
 ## Licence
 
-MIT — see [LICENSE](LICENSE). The image is my own work, drawn from scratch for
-this entry.
+MIT. See [LICENSE](LICENSE). The image is my own work.
