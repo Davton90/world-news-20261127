@@ -8,32 +8,28 @@ My entry for make.fun's daily news-image bounty for Friday 27 November 2026.
 The repository holds one 1024×1024 PNG, `entry.png`, and a short Python
 program that copies it to `/output/entry.png`.
 
-The page is a front page of 49 dated stories from 28 countries:
+The page is a front page of 37 dated stories from 24 countries:
 
 - **Lead, Middle East / economy:** the US fires on a ship that violated its
   blockade of Iranian ports; France enters recession as fuel costs bite;
   Norse Atlantic's Norwegian arm files for bankruptcy.
-- **Europe:** Zelensky calls the Trump-Putin "friendship" strange; Russia
-  downs drones while Kyiv claims a laser kill; Putin unveils a nuclear
-  submarine; Spain votes with the far right close; eight migrants die near
-  the Canary Islands; the UK benefits portal is down after a cyber incident;
-  the EU budget summit ends without a deal.
-- **Asia and Oceania:** Malinin's 114.81 short-programme record; Bangladesh
-  party clashes; Indonesia ends the search for 14 miners; New Zealand's
-  coalition falls to 65 seats; a school blast in Kunar; China's first foreign
-  astronaut; Trump tariffs; an Indian cyber-fraud raid; the Mecca pact;
-  Sheikh Hasina's return plan.
+- **Europe:** Zelensky calls the Trump-Putin bond "strange"; Russia downs
+  drones while Kyiv claims a laser kill; Putin unveils a hypersonic nuclear
+  submarine; Spain votes with the far right close; the UK benefits portal is
+  down after a cyber incident; the EU budget summit ends without a deal;
+  France will stockpile rare earths.
+- **Asia and Oceania:** Malinin's short-programme record; Bangladesh party
+  clashes; Indonesia ends the search for 14 miners; New Zealand's coalition
+  falls to 65 seats; China's first foreign astronaut; an Indian cyber-fraud
+  raid; Beijing warns on Trump tariffs.
 - **Americas:** Canada's Supreme Court upholds Quebec's symbols ban;
-  Thanksgiving storms cut power to 260,000; Macy's parade is postponed;
-  Mexico complains over DEA tip lines; Colombia ends a hostage siege; a Peru
-  helicopter crash; floods in Peru and Ecuador; Venezuela repeals its
-  opposition ban; Puerto Rico protests; a campaign to expel Canada's US
-  ambassador.
+  Thanksgiving storms cut power to 260,000; Mexico complains over DEA tip
+  lines; Colombia ends a hostage siege; a Peru helicopter crash; Venezuela
+  repeals its opposition ban; El Nino floods Peru and Ecuador.
 - **Africa and the Middle East:** an Israeli strike on a Gaza clinic kills
-  two MSF staff; Israel kills four in Gaza; Iran's readiness warning; Houthi
-  attacks condemned; Yemen's hunger crisis; the Netanyahu decision; a Cairo
-  tanker fire kills 31; Uganda's mRNA Ebola trial; elephants kill a Swiss
-  tourist in Cameroon; sinking African cities.
+  two MSF staff; Iran's readiness warning; Houthi attacks condemned; a Cairo
+  tanker fire kills 31; Uganda's mRNA Ebola trial; sinking African cities;
+  the Netanyahu decision.
 - **Also:** OpenAI countersues Apple; the chess opening draw; Fofana booed;
   CIA documents; a Swedish ADHD clinic; AI bots and UK restaurants.
 
